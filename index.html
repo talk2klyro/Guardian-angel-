@@ -7,57 +7,72 @@
   <title>Khadija Muhammad Aliyu | Link in Bio</title>
   <style>
     body {
-      font-family: Arial, sans-serif;
+      font-family: 'Arial', sans-serif;
       margin: 0;
-      background-color: #f6f9fc;
+      background-color: #f4f7fb;
       color: #333;
-      text-align: center;
+      display: flex;
+      justify-content: center;
       padding: 20px;
     }
     .container {
-      max-width: 500px;
-      margin: auto;
+      max-width: 420px;
+      width: 100%;
       background: #fff;
       padding: 20px;
       border-radius: 16px;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+      text-align: center;
+    }
+    .profile-pic {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      background: #d1d5db url('https://via.placeholder.com/120') center/cover no-repeat;
+      margin: auto;
     }
     h1 {
-      margin-bottom: 5px;
+      margin-top: 15px;
       font-size: 1.8rem;
-      color: #2c3e50;
     }
     h2 {
       font-size: 1rem;
-      color: #7f8c8d;
       font-weight: normal;
-      margin-top: 0;
+      color: #6b7280;
+      margin-top: 5px;
     }
     .location {
       font-size: 0.9rem;
-      margin: 5px 0 15px;
+      color: #4b5563;
+      margin-bottom: 15px;
+    }
+    .about {
+      font-size: 0.95rem;
       color: #555;
+      margin: 15px 0;
+      line-height: 1.4;
     }
     .btn {
-      display: inline-block;
-      padding: 12px 20px;
-      margin: 10px 0;
+      display: block;
+      padding: 12px;
+      margin: 8px 0;
       border-radius: 8px;
       text-decoration: none;
       font-weight: bold;
       background: #25d366;
       color: white;
-      transition: background 0.3s;
+      transition: transform 0.2s, background 0.3s;
     }
     .btn:hover {
       background: #20b857;
+      transform: translateY(-2px);
     }
     .section {
       margin-top: 20px;
       text-align: left;
     }
     .section h3 {
-      color: #2c3e50;
+      color: #111827;
       font-size: 1.2rem;
       margin-bottom: 10px;
     }
@@ -66,10 +81,11 @@
       padding: 0;
     }
     ul li {
-      background: #f1f5f9;
+      background: #f9fafb;
       padding: 8px 12px;
       border-radius: 6px;
       margin-bottom: 8px;
+      font-size: 0.95rem;
     }
     .testimonial {
       font-style: italic;
@@ -79,16 +95,39 @@
       border-left: 5px solid #f59e0b;
       margin-top: 10px;
     }
+    .socials {
+      margin-top: 15px;
+    }
+    .socials a {
+      margin: 0 8px;
+      font-size: 1.2rem;
+      color: #555;
+      text-decoration: none;
+    }
+    footer {
+      margin-top: 20px;
+      font-size: 0.8rem;
+      color: #6b7280;
+    }
   </style>
 </head>
 <body>
   <div class="container">
+    <div class="profile-pic"></div>
     <h1>Khadija Muhammad Aliyu</h1>
     <h2>Junior Community Health Extension Worker</h2>
     <p class="location">📍 Damaturu</p>
 
-    <a class="btn" href="https://wa.me/2348147616483" target="_blank">💬 Chat on WhatsApp</a>
+    <p class="about">
+      Passionate about delivering accessible and quality health services to the community.
+    </p>
 
+    <!-- Action Buttons -->
+    <a class="btn" href="https://wa.me/2348147616483" target="_blank">💬 Chat on WhatsApp</a>
+    <a class="btn" href="tel:+2348147616483">📞 Call Now</a>
+    <a class="btn" href="mailto:example@email.com">✉ Email Me</a>
+
+    <!-- Services -->
     <div class="section">
       <h3>🩺 Services</h3>
       <ul>
@@ -96,10 +135,22 @@
       </ul>
     </div>
 
+    <!-- Testimonials -->
     <div class="section">
       <h3>💬 Testimonials</h3>
       <div class="testimonial">"Very healthy one, I recommend!"</div>
     </div>
+
+    <!-- Social Links -->
+    <div class="socials">
+      <a href="#" title="Facebook">🔵</a>
+      <a href="#" title="Instagram">📸</a>
+      <a href="#" title="LinkedIn">💼</a>
+    </div>
+
+    <footer>
+      &copy; 2025 Khadija Muhammad Aliyu | All Rights Reserved
+    </footer>
   </div>
 </body>
-</html>
+    </html>
